@@ -1,3 +1,4 @@
+
     const heading=React.createElement("h1","","this is bhargavi inside react");
     const root=ReactDOM.createRoot(document.getElementById("root"));
     root.render(heading);
@@ -20,8 +21,9 @@
 
 
 
-    const heading1=React.createElement("h1",{id:"parent"},React.createElement(
-        "h1",{id:"child1"},
+    const heading1=React.createElement("div",{id:"parent"}
+        ,React.createElement(
+        "div",{id:"child1"},
     React.createElement("h1","","I am created by structure1 that is div inside an div")));
     const root1=ReactDOM.createRoot(document.getElementById("structure1"));
     root1.render(heading1);
@@ -43,8 +45,8 @@
      */
 
 
-      const heading2=React.createElement("h1",{id:"parent1"},React.createElement(
-        "h1",{id:"child2"},
+      const heading2=React.createElement("div",{id:"parent1"},React.createElement(
+        "div",{id:"child2"},
     [React.createElement("h1","","I am created by structure2 "),React.createElement("h1","","siblings example ")]
     ));
     const root2=ReactDOM.createRoot(document.getElementById("structure2"));
@@ -68,12 +70,12 @@
      * 
      */
 
-    const heading3=React.createElement("h1",{id:"parent"},[
-        React.createElement("h1",{id:"child1"},
+    const heading3=React.createElement("div",{id:"parent"},[
+        React.createElement("div",{id:"child1"},
            [React.createElement("h1","","I am h1 tag of child 1 in 3rd structure  "),React.createElement("h2","","I am h2 tag of child 1 in 3rd structure")]
         ),
 
-        React.createElement("h1",{id:"child2"},
+        React.createElement("div",{id:"child2"},
            [React.createElement("h1","","I am h1 tag of child 2 in 3rd structure  "),React.createElement("h2","","I am h2 tag of child 2 in 3rd structure")]
         )
 
