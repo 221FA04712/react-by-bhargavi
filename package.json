@@ -23,7 +23,6 @@
   "browserlist": [
     "last 2 Chrome version"
   ],
-
   "dependencies": {
     "react": "^19.2.3",
     "react-dom": "^19.2.3"
