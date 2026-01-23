@@ -1,4 +1,4 @@
-#Namaste React from zero to herooo
+# Namaste React from zero to herooo
 
 # parcel
 -dev build creation
@@ -20,3 +20,26 @@
 -Tree shaking
 -Transpilation
 -Diff dev and prod bundles
+
+#  lets plan our app(low level plan):
+
+
+App
+      -header
+               --logo
+               --nav items
+     -body
+              --search
+              --restaurent Container
+                        ----restaurent Cards
+                                    -----img
+                                    -----name of restaurent
+                                    -----list of cuisine in restaurent
+                                    -----star rating
+                                    -----delivery time
+
+    -footer
+               --copy rights
+               --links
+               --Address
+               --contact
